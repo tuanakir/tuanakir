@@ -1,52 +1,48 @@
-# Hi, I'm Tuana Kır 👋
+# Hello👋, I'm Tuana Kır
+### Software Developer
 
-Computer Engineering Graduate from Istanbul Kültür University.
+I'm a Computer Engineering student with experience in backend development, Flutter mobile applications, Docker-based deployments, and RESTful APIs. I enjoy building practical software solutions, learning new technologies, and contributing to real-world projects.
 
-## 💻 Technical Skills
+📚 Currently Learning & Refreshing
+• Java
+• SQL
+• Spring Boot
 
-### Languages
-- Java
-- Dart
-- JavaScript
-- SQL
+## Skills
 
-### Mobile
-- Flutter
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="firebase" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="c#" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>&nbsp;
+</p>
 
-### Backend
-- FastAPI
-- REST API
+## Projects
 
-### Databases
-- PostgreSQL
-- SQLite
-- Firebase
+### mini-PaaS
 
-### DevOps
-- Docker
-- Docker Swarm
-- Traefik
-- Prometheus
-- Grafana
+A cloud-native Mini Platform-as-a-Service (PaaS) that automates application deployment from GitHub repositories using Docker, FastAPI, and microservice architecture.
 
-### Tools
-- Git
-- GitHub
+[View Project](https://github.com/tuanakir/mini-PaaS)
 
-## Featured Projects
+---
 
-🚀 Mini-PaaS Platform
+### volunteerApp
 
-📱 Volunteer App
+A Flutter-based mobile application that connects volunteers with organizations, making it easy to discover, join, and manage volunteer activities.
 
-🏦 Banking API (In Progress)
+[View Project](https://github.com/tuanakir/volunteerApp)
 
-## Currently Learning
+---
 
-Spring Boot
+## GitHub Stats
 
-Microservices
+<img src="https://github-readme-stats.vercel.app/api?username=tuanakir&show_icons=true&count_private=true&theme=default" alt="GitHub İstatistikleri" />
 
-System Design
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuanakir&layout=compact&theme=default" alt="En Çok Kullanılan Diller" />
 
-⭐ Thanks for visiting my profile!
