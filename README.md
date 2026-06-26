@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Tuana Kır 👋
 
-<!--
-**tuanakir/tuanakir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Graduate from Istanbul Kültür University.
 
-Here are some ideas to get you started:
+## 💻 Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+- Java
+- Dart
+- JavaScript
+- SQL
+
+### Mobile
+- Flutter
+
+### Backend
+- FastAPI
+- REST API
+
+### Databases
+- PostgreSQL
+- SQLite
+- Firebase
+
+### DevOps
+- Docker
+- Docker Swarm
+- Traefik
+- Prometheus
+- Grafana
+
+### Tools
+- Git
+- GitHub
+
+## Featured Projects
+
+🚀 Mini-PaaS Platform
+
+📱 Volunteer App
+
+🏦 Banking API (In Progress)
+
+## Currently Learning
+
+Spring Boot
+
+Microservices
+
+System Design
+
+⭐ Thanks for visiting my profile!
